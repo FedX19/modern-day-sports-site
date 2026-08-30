@@ -44,8 +44,8 @@ export const products = [
     logo: {
       src: "/brand/unitehq-logo.png",
       alt: "UniteHQ logo",
-      width: 640,
-      height: 180,
+      width: 428,
+      height: 145,
     },
   },
   {

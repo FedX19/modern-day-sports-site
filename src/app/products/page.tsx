@@ -55,7 +55,7 @@ export default function ProductsPage() {
                   alt={product.logo.alt}
                   width={product.logo.width}
                   height={product.logo.height}
-                  className="product-logo"
+                  className={`product-logo product-logo-${product.slug}`}
                 />
                 <p className="muted" style={{ margin: 0, fontSize: "var(--text-small)" }}>
                   Website

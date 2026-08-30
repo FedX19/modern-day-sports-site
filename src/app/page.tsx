@@ -80,7 +80,7 @@ export default function HomePage() {
                     alt={product.logo.alt}
                     width={product.logo.width}
                     height={product.logo.height}
-                    className="product-logo"
+                    className={`product-logo product-logo-${product.slug}`}
                   />
                 </div>
                 <p className="eyebrow">{product.category}</p>
@@ -162,7 +162,7 @@ export default function HomePage() {
                     alt=""
                     width={product.logo.width}
                     height={product.logo.height}
-                    className="product-logo"
+                    className={`product-logo product-logo-${product.slug}`}
                   />
                   <h3>{product.name}</h3>
                   <p>{product.category}</p>
