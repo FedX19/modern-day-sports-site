@@ -39,7 +39,7 @@ export const products = [
       "Player-development programs",
       "Athletes and families",
     ],
-    href: "https://unite-hq.com",
+    href: "https://app.unite-hq.com",
     cta: "Explore UniteHQ",
     logo: {
       src: "/brand/unitehq-logo.png",

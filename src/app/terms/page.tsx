@@ -73,7 +73,7 @@ export default function TermsPage() {
           <div className="legal-block">
             <h2>External product links</h2>
             <p>
-              This website links to independent product websites, including unite-hq.com and
+              This website links to independent product websites, including app.unite-hq.com and
               modern-day-coach.com. Those sites have their own terms, privacy policies, and
               operating practices. {company.legalName} is not responsible for the content or
               operation of third-party sites except as stated in the terms of those products.

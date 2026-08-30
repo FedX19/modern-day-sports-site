@@ -91,7 +91,7 @@ export default function PrivacyPage() {
           <div className="legal-block">
             <h2>External links</h2>
             <p>
-              This website links to product websites, including unite-hq.com and
+              This website links to product websites, including app.unite-hq.com and
               modern-day-coach.com. Those sites are operated separately. If you follow an
               external link, the privacy practices of that site apply.
             </p>
