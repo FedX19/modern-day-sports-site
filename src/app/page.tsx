@@ -173,8 +173,8 @@ export default function HomePage() {
               ))}
             </div>
             <p className="eco-note">
-              Someone reviewing modern-day-sports.com, unite-hq.com, and modern-day-coach.com
-              should see the same company behind a connected set of sports products.
+              Modern Day Sports LLC is the company behind UniteHQ, Modern Day Coach, and
+              additional sports technology products in development.
             </p>
           </div>
         </div>
