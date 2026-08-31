@@ -471,7 +471,8 @@ img {
 .product-logo-wrap {
   display: flex;
   align-items: center;
-  min-height: 72px;
+  justify-content: center;
+  min-height: 96px;
   height: auto;
   margin-bottom: 22px;
 }
@@ -481,11 +482,15 @@ img {
   max-width: 100%;
   height: 64px;
   object-fit: contain;
-  object-position: left center;
+  object-position: center;
 }
 
 .product-logo-unitehq {
   height: 48px;
+}
+
+.product-logo-modern-day-coach {
+  height: 92px;
 }
 
 .product-card .eyebrow {
@@ -1185,6 +1190,10 @@ body:has(#mobile-nav-panel:popover-open) .mobile-nav-toggle span:nth-child(3) {
     height: 56px;
   }
 
+  .product-logo-modern-day-coach {
+    height: 104px;
+  }
+
   .footer-grid {
     grid-template-columns: 1fr 1fr;
     gap: 28px 20px;
@@ -1270,6 +1279,14 @@ body:has(#mobile-nav-panel:popover-open) .mobile-nav-toggle span:nth-child(3) {
 
   .product-logo-unitehq {
     height: 64px;
+  }
+
+  .product-logo-modern-day-coach {
+    height: 112px;
+  }
+
+  .product-logo-wrap {
+    min-height: 112px;
   }
 
   .product-aside .product-logo-unitehq {
