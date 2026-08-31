@@ -238,9 +238,6 @@ export default function HomePage() {
               {contactEmail}
             </a>
             <div className="button-row">
-              <a className="button" href={`mailto:${contactEmail}`}>
-                Email Modern Day Sports
-              </a>
               <Link className="button button-secondary" href="/contact">
                 Contact page
               </Link>

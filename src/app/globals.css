@@ -720,8 +720,10 @@ img {
 }
 
 .contact-email {
-  display: inline-block;
-  margin: 16px 0 0;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin: 12px 0 0;
   color: var(--accent-soft);
   font-size: 1.05rem;
   font-weight: var(--weight-semibold);

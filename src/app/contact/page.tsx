@@ -36,11 +36,6 @@ export default function ContactPage() {
             <a className="contact-email" href={`mailto:${contactEmail}`}>
               {contactEmail}
             </a>
-            <div className="button-row" style={{ marginTop: 12 }}>
-              <a className="button" href={`mailto:${contactEmail}`}>
-                Email {contactEmail}
-              </a>
-            </div>
           </div>
           <div className="contact-row">
             <span>Product websites</span>
