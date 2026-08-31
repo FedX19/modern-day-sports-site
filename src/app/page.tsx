@@ -24,19 +24,30 @@ export default function HomePage() {
               </Link>
             </div>
           </div>
-          <div className="hero-visual" aria-hidden="true">
-            <div className="hero-grid-lines" />
+          <div className="hero-visual">
+            <div className="hero-grid-lines" aria-hidden="true" />
             <div className="hero-visual-inner">
               <BrandLogo size="hero" />
+              <div className="hero-rule" aria-hidden="true" />
               <div className="hero-nodes">
-                <div className="hero-node">
-                  <span>Product</span>
-                  <strong>UniteHQ</strong>
-                </div>
-                <div className="hero-node">
-                  <span>Product</span>
-                  <strong>Modern Day Coach</strong>
-                </div>
+                {products.map((product) => (
+                  <a
+                    key={product.slug}
+                    className={`hero-node hero-node-${product.slug}`}
+                    href={product.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`${product.name} website`}
+                  >
+                    <Image
+                      src={product.logo.src}
+                      alt={product.logo.alt}
+                      width={product.logo.width}
+                      height={product.logo.height}
+                      className={`hero-node-logo hero-node-logo-${product.slug}`}
+                    />
+                  </a>
+                ))}
               </div>
             </div>
           </div>

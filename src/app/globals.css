@@ -354,6 +354,17 @@ img {
   height: auto;
 }
 
+.hero-rule {
+  width: min(220px, 56%);
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(33, 172, 88, 0.55),
+    transparent
+  );
+}
+
 .hero-nodes {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -362,26 +373,40 @@ img {
 }
 
 .hero-node {
-  padding: 14px 16px;
-  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 112px;
+  padding: 20px 16px;
+  border-radius: var(--radius-md);
   border: 1px solid var(--line);
-  background: rgba(16, 18, 20, 0.7);
+  background: rgba(16, 18, 20, 0.72);
+  transition:
+    border-color 0.2s var(--ease),
+    background 0.2s var(--ease),
+    transform 0.2s var(--ease);
 }
 
-.hero-node span {
-  display: block;
-  color: var(--muted);
-  font-size: 0.6875rem;
-  font-weight: var(--weight-semibold);
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  margin-bottom: 4px;
+.hero-node:hover {
+  border-color: rgba(33, 172, 88, 0.42);
+  background: rgba(16, 18, 20, 0.92);
+  transform: translateY(-2px);
 }
 
-.hero-node strong {
+.hero-node-logo {
   display: block;
-  font-size: var(--text-small);
-  font-weight: var(--weight-semibold);
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+.hero-node-logo-unitehq {
+  height: 38px;
+}
+
+.hero-node-logo-modern-day-coach {
+  height: 86px;
 }
 
 /* Principle cards */
@@ -1227,7 +1252,20 @@ body:has(#mobile-nav-panel:popover-open) .mobile-nav-toggle span:nth-child(3) {
   }
 
   .hero-nodes {
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .hero-node {
+    min-height: 96px;
+    padding: 16px 12px;
+  }
+
+  .hero-node-logo-unitehq {
+    height: 32px;
+  }
+
+  .hero-node-logo-modern-day-coach {
+    height: 72px;
   }
 
   .product-logo-unitehq {
@@ -1257,13 +1295,15 @@ body:has(#mobile-nav-panel:popover-open) .mobile-nav-toggle span:nth-child(3) {
   .button,
   .product-card,
   .eco-child,
+  .hero-node,
   .mobile-nav-panel,
   .mobile-nav-toggle span {
     transition: none;
   }
 
   .button:hover,
-  .product-card:hover {
+  .product-card:hover,
+  .hero-node:hover {
     transform: none;
   }
 }
